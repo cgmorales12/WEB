@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WEB\\Semana 1\\MVCASP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFBCA8AD-3FAC-424E-8C27-6A1D8D346CAE}|MVCASP.csproj|d:\\web\\semana 1\\mvcasp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BFBCA8AD-3FAC-424E-8C27-6A1D8D346CAE}|MVCASP.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFBCA8AD-3FAC-424E-8C27-6A1D8D346CAE}|MVCASP.csproj|d:\\web\\semana 1\\mvcasp\\data\\migrations\\20250810230004_paises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFBCA8AD-3FAC-424E-8C27-6A1D8D346CAE}|MVCASP.csproj|solutionrelative:data\\migrations\\20250810230004_paises.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFBCA8AD-3FAC-424E-8C27-6A1D8D346CAE}|MVCASP.csproj|d:\\web\\semana 1\\mvcasp\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFBCA8AD-3FAC-424E-8C27-6A1D8D346CAE}|MVCASP.csproj|solutionrelative:controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFBCA8AD-3FAC-424E-8C27-6A1D8D346CAE}|MVCASP.csproj|d:\\web\\semana 1\\mvcasp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BFBCA8AD-3FAC-424E-8C27-6A1D8D346CAE}|MVCASP.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFBCA8AD-3FAC-424E-8C27-6A1D8D346CAE}|MVCASP.csproj|d:\\web\\semana 1\\mvcasp\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFBCA8AD-3FAC-424E-8C27-6A1D8D346CAE}|MVCASP.csproj|solutionrelative:models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFBCA8AD-3FAC-424E-8C27-6A1D8D346CAE}|MVCASP.csproj|d:\\web\\semana 1\\mvcasp\\data\\migrations\\20250810225901_provincias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFBCA8AD-3FAC-424E-8C27-6A1D8D346CAE}|MVCASP.csproj|solutionrelative:data\\migrations\\20250810225901_provincias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\WEB\\Semana 1\\MVCASP\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\WEB\\Semana 1\\MVCASP\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-11T03:14:20.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20250810230004_Paises.cs",
+              "DocumentMoniker": "D:\\WEB\\Semana 1\\MVCASP\\Data\\Migrations\\20250810230004_Paises.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20250810230004_Paises.cs",
+              "ToolTip": "D:\\WEB\\Semana 1\\MVCASP\\Data\\Migrations\\20250810230004_Paises.cs",
+              "RelativeToolTip": "Data\\Migrations\\20250810230004_Paises.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T23:00:04.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20250810225901_Provincias.cs",
+              "DocumentMoniker": "D:\\WEB\\Semana 1\\MVCASP\\Data\\Migrations\\20250810225901_Provincias.cs",
+              "RelativeDocumentMoniker": "Data\\Migrations\\20250810225901_Provincias.cs",
+              "ToolTip": "D:\\WEB\\Semana 1\\MVCASP\\Data\\Migrations\\20250810225901_Provincias.cs",
+              "RelativeToolTip": "Data\\Migrations\\20250810225901_Provincias.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T22:59:02.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\WEB\\Semana 1\\MVCASP\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\WEB\\Semana 1\\MVCASP\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T13:48:02.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "D:\\WEB\\Semana 1\\MVCASP\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientesController.cs",
+              "ToolTip": "D:\\WEB\\Semana 1\\MVCASP\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "Controllers\\ClientesController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:38:54.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "D:\\WEB\\Semana 1\\MVCASP\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Models\\Cliente.cs",
+              "ToolTip": "D:\\WEB\\Semana 1\\MVCASP\\Models\\Cliente.cs",
+              "RelativeToolTip": "Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T13:08:28.738Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
